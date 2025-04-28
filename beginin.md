@@ -22,3 +22,57 @@ ssh-add ~/.ssh/id_ed25519
 git branch -M main 
 git push -u origin main 
 ```
+
+# Devise
+
+## Add Devise
+ ``` 
+    bundle add devise
+ ``` 
+
+## install devise 
+ ``` 
+  rails g devise:install
+ ``` 
+
+## devise views
+ ``` 
+    bundle add tailwind_devise
+ ``` 
+
+
+
+## devise views
+ ``` 
+   rails g tailwind_devise:views
+ ``` 
+
+
+## devise User
+ ``` 
+   rails g devise User
+
+ ``` 
+
+## Migración
+ ``` 
+  rails db:migrate
+ ``` 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
